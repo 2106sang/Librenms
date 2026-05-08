@@ -1,7 +1,8 @@
-# Subject
+# Subject | Alert title -> đưa đoạn mã này vào Alert title
 {{ $alert->state == 0 ? '✅' : '🚨' }} [{{ $alert->state == 0 ? 'RECOVERY' : 'CRITICAL' }}] TRUNK PORT ALERT — {{ strtoupper($alert->sysName ?: $alert->hostname) }} ({{ $alert->location }}) 
 
-#Template
+
+#Template -> đưa đoạn mã này vào Template
 <!DOCTYPE html><html><body style="margin:0;padding:16px;background:#f4f4f4;font-family:Arial,sans-serif">
 <div style="max-width:600px;margin:0 auto;background:#fff;border-radius:8px;overflow:hidden;border:1px solid #ddd">
 
